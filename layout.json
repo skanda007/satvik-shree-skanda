@@ -1,0 +1,151 @@
+{
+  "output": {
+    "x": 0,
+    "y": 0,
+    "w": 1046,
+    "h": 865,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 1.0,
+    "pin_h_pct": 0.9100112485939258,
+    "is_visible": true,
+    "min_size": [
+      320,
+      240
+    ]
+  },
+  "minimap": {
+    "x": 1357,
+    "y": 7,
+    "w": 158,
+    "h": 116,
+    "is_pinned": false,
+    "pin_x_pct": 0.8834635416666666,
+    "pin_y_pct": 0.007874015748031496,
+    "pin_w_pct": 0.1171875,
+    "pin_h_pct": 0.20247469066366705,
+    "is_visible": true,
+    "min_size": [
+      80,
+      60
+    ]
+  },
+  "pov": {
+    "x": 1134,
+    "y": 143,
+    "w": 392,
+    "h": 132,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "debug": {
+    "x": 1128,
+    "y": 308,
+    "w": 384,
+    "h": 148,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "performance": {
+    "x": 0,
+    "y": 229,
+    "w": 312,
+    "h": 156,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "decision": {
+    "x": 1169,
+    "y": 539,
+    "w": 312,
+    "h": 192,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "confidence": {
+    "x": 0,
+    "y": 40,
+    "w": 204,
+    "h": 96,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "process_log": {
+    "x": 0,
+    "y": 499,
+    "w": 312,
+    "h": 120,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "compass": {
+    "x": 403,
+    "y": 27,
+    "w": 204,
+    "h": 96,
+    "is_pinned": false,
+    "pin_x_pct": 0.0,
+    "pin_y_pct": 0.0,
+    "pin_w_pct": 0.0,
+    "pin_h_pct": 0.0,
+    "is_visible": true,
+    "min_size": [
+      100,
+      50
+    ]
+  },
+  "_meta": {
+    "saved_at_w": 1536,
+    "saved_at_h": 889,
+    "version": 2
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "nodes": {
+    "0": [
+      266,
+      699
+    ],
+    "1": [
+      613,
+      419
+    ],
+    "2": [
+      695,
+      422
+    ],
+    "3": [
+      757,
+      522
+    ]
+  },
+  "source": 0,
+  "destination": 3,
+  "types": {
+    "0": "source",
+    "1": "normal",
+    "2": "normal",
+    "3": "dest"
+  },
+  "nav_mode": "MANUAL_WAYPOINTS"
+}

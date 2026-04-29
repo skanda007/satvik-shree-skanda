@@ -1,0 +1,458 @@
+{
+  "_last_used": "case 1",
+  "presets": {
+    "__DEFAULT__": {
+      "output": {
+        "x": 0,
+        "y": 0,
+        "w": 1113,
+        "h": 898,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 1.0,
+        "pin_h_pct": 0.9166666666666666,
+        "is_visible": true,
+        "min_size": [
+          320,
+          240
+        ]
+      },
+      "minimap": {
+        "x": 1338,
+        "y": 0,
+        "w": 178,
+        "h": 156,
+        "is_pinned": false,
+        "pin_x_pct": 0.8203125,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.1171875,
+        "pin_h_pct": 0.1875,
+        "is_visible": true,
+        "min_size": [
+          80,
+          60
+        ]
+      },
+      "pov": {
+        "x": 1263,
+        "y": 173,
+        "w": 265,
+        "h": 286,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "debug": {
+        "x": 1122,
+        "y": 534,
+        "w": 384,
+        "h": 148,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": false,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "performance": {
+        "x": 30,
+        "y": 526,
+        "w": 312,
+        "h": 156,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": false,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "decision": {
+        "x": 1224,
+        "y": 479,
+        "w": 312,
+        "h": 192,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "confidence": {
+        "x": 1217,
+        "y": 681,
+        "w": 204,
+        "h": 96,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "process_log": {
+        "x": 1199,
+        "y": 785,
+        "w": 312,
+        "h": 120,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "compass": {
+        "x": 435,
+        "y": 33,
+        "w": 204,
+        "h": 96,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "_meta": {
+        "saved_at_w": 1200,
+        "saved_at_h": 800,
+        "version": 2
+      }
+    },
+    "case 1": {
+      "output": {
+        "x": 0,
+        "y": 1,
+        "w": 1536,
+        "h": 879,
+        "is_pinned": true,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.00125,
+        "pin_w_pct": 1.0,
+        "pin_h_pct": 0.91625,
+        "is_visible": true,
+        "min_size": [
+          320,
+          240
+        ]
+      },
+      "minimap": {
+        "x": 1413,
+        "y": 14,
+        "w": 109,
+        "h": 125,
+        "is_pinned": true,
+        "pin_x_pct": 0.919921875,
+        "pin_y_pct": 0.014583333333333334,
+        "pin_w_pct": 0.07096354166666667,
+        "pin_h_pct": 0.13020833333333334,
+        "is_visible": true,
+        "min_size": [
+          80,
+          60
+        ]
+      },
+      "pov": {
+        "x": 1393,
+        "y": 182,
+        "w": 533,
+        "h": 206,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "debug": {
+        "x": 0,
+        "y": 189,
+        "w": 275,
+        "h": 212,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "performance": {
+        "x": 1437,
+        "y": 409,
+        "w": 510,
+        "h": 224,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "decision": {
+        "x": 1448,
+        "y": 667,
+        "w": 427,
+        "h": 134,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "confidence": {
+        "x": 0,
+        "y": 53,
+        "w": 204,
+        "h": 96,
+        "is_pinned": true,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.05520833333333333,
+        "pin_w_pct": 0.1328125,
+        "pin_h_pct": 0.1,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "process_log": {
+        "x": 1429,
+        "y": 838,
+        "w": 510,
+        "h": 172,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "compass": {
+        "x": 2063,
+        "y": 522,
+        "w": 334,
+        "h": 138,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "_meta": {
+        "saved_at_w": 1536,
+        "saved_at_h": 960,
+        "version": 2
+      }
+    },
+    "case 2": {
+      "output": {
+        "x": 0,
+        "y": 2,
+        "w": 896,
+        "h": 939,
+        "is_pinned": true,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0020833333333333333,
+        "pin_w_pct": 1.0,
+        "pin_h_pct": 0.91625,
+        "is_visible": true,
+        "min_size": [
+          320,
+          240
+        ]
+      },
+      "minimap": {
+        "x": 1337,
+        "y": 0,
+        "w": 140,
+        "h": 150,
+        "is_pinned": true,
+        "pin_x_pct": 0.8704427083333334,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.09114583333333333,
+        "pin_h_pct": 0.15625,
+        "is_visible": true,
+        "min_size": [
+          80,
+          60
+        ]
+      },
+      "pov": {
+        "x": 1089,
+        "y": 152,
+        "w": 417,
+        "h": 172,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "debug": {
+        "x": 0,
+        "y": 158,
+        "w": 215,
+        "h": 177,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "performance": {
+        "x": 1123,
+        "y": 341,
+        "w": 399,
+        "h": 187,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "decision": {
+        "x": 1132,
+        "y": 556,
+        "w": 334,
+        "h": 112,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "confidence": {
+        "x": 0,
+        "y": 53,
+        "w": 204,
+        "h": 96,
+        "is_pinned": true,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.05520833333333333,
+        "pin_w_pct": 0.1328125,
+        "pin_h_pct": 0.1,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "process_log": {
+        "x": 1117,
+        "y": 699,
+        "w": 399,
+        "h": 144,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "compass": {
+        "x": 1612,
+        "y": 435,
+        "w": 261,
+        "h": 115,
+        "is_pinned": false,
+        "pin_x_pct": 0.0,
+        "pin_y_pct": 0.0,
+        "pin_w_pct": 0.0,
+        "pin_h_pct": 0.0,
+        "is_visible": true,
+        "min_size": [
+          100,
+          50
+        ]
+      },
+      "_meta": {
+        "saved_at_w": 1536,
+        "saved_at_h": 960,
+        "version": 2
+      }
+    }
+  }
+}
